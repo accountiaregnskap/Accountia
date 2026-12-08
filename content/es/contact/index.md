@@ -5,7 +5,7 @@ lead: "Cuéntanos en qué podemos ayudarte. Respondemos en horario laboral."
 bg: "/images/hero.jpg"
 ---
 
-Nuestra oficina está en [AMFI Knarvik](https://amfi.no/amfi-knarvik/butikker/accountia-regnskap/), en Alver, Kvernhusmyrane 1, 5914 Isdalstø. También atendemos a empresas de toda Noruega a distancia. Consulta nuestros [servicios de contabilidad y nóminas](/es/services/), [precios](/es/prices/) o [cómo cambiar de asesoría contable](/es/cambiar-asesoria/).
+Nuestra oficina está en [AMFI Knarvik](https://amfi.no/amfi-knarvik/butikker/accountia-regnskap/), en Alver, Kvernhusmyrane 1, 5914 Isdalstø. También atendemos a distancia a [empresas de Bergen y del oeste de Noruega](/es/bergen-vestland/), así como del resto del país. Consulta nuestros [servicios de contabilidad y nóminas](/es/services/), [precios](/es/prices/) o [cómo cambiar de asesoría contable](/es/cambiar-asesoria/).
 
 {{< service_bento
   variant="soft"
