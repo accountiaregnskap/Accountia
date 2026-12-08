@@ -26,7 +26,7 @@ no:
   topic-mva:
     title: "Hjelp med MVA og mva-melding | Accountia"
   topic-arsoppgjor:
-    title: "Årsoppgjør for bedrifter | Accountia"
+    title: "Årsoppgjør for AS og ENK | Accountia Regnskap"
   topic-radgivning:
     title: "Økonomisk rådgivning for bedrifter | Accountia"
   topic-handverk:
@@ -70,7 +70,7 @@ en:
   topic-mva:
     title: "VAT Accounting and Returns in Norway | Accountia"
   topic-arsoppgjor:
-    title: "Year-End Accounting in Norway | Accountia"
+    title: "Year-end accounting in Norway | Accountia Regnskap"
   topic-radgivning:
     title: "Financial Advice for Businesses in Norway | Accountia"
   topic-handverk:
@@ -114,7 +114,7 @@ es:
   topic-mva:
     title: "Contabilidad y declaraciones de IVA en Noruega | Accountia"
   topic-arsoppgjor:
-    title: "Cierre contable anual en Noruega | Accountia"
+    title: "Cierre anual para empresas en Noruega | Accountia Regnskap"
   topic-radgivning:
     title: "Asesoría financiera para empresas en Noruega | Accountia"
   topic-handverk:
@@ -132,7 +132,7 @@ es:
 
 ar:
   home:
-    title: "محاسب في النرويج | تواصل بالعربية مع Accountia"
+    title: "محاسب في النرويج | Accountia Regnskap"
     description: "تبحث عن محاسب في النرويج؟ نساعد الشركات في مسك الدفاتر والرواتب وضريبة القيمة المضافة والإقفال السنوي. مكتبنا في كنارفيك ويمكنك مراسلتنا بالعربية."
   site-services:
     title: "خدمات محاسبية للشركات في النرويج | Accountia"
@@ -158,7 +158,7 @@ ar:
   topic-mva:
     title: "محاسبة وإقرارات ضريبة القيمة المضافة في النرويج | Accountia"
   topic-arsoppgjor:
-    title: "الإقفال المحاسبي السنوي للشركات في النرويج | Accountia"
+    title: "الإقفال السنوي للشركات في النرويج | Accountia Regnskap"
   topic-radgivning:
     title: "استشارات مالية للشركات في النرويج | Accountia"
   topic-handverk:

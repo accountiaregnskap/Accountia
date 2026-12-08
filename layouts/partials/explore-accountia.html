@@ -15,8 +15,8 @@
         <h3><a href="{{ $guide.services }}">{{ $catalog.ui.services }}</a></h3>
         <p>{{ $catalog.ui.serviceIntro }}</p>
         <ul class="explore-links" role="list">
-          {{ range (slice "mva" "arsoppgjor" "radgivning") }}
-          {{ with site.GetPage (printf "/tema-%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+          {{ range (slice "/tema-mva" "/tema-arsoppgjor" "/tema-radgivning" "/regnskapsforer-alver" "/digital-regnskapsforer") }}
+          {{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
           {{ end }}
         </ul>
       </div>

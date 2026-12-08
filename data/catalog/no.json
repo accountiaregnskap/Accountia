@@ -61,7 +61,7 @@
       ]
     },
     "arsoppgjor": {
-      "lead": "Få hjelp til å gjøre ferdig regnskapet, rydde i åpne poster og avklare hva som skal leveres for bedriften din.",
+      "lead": "Få hjelp med årsoppgjør og skattemelding for aksjeselskap (AS) eller enkeltpersonforetak (ENK). Vi gjennomgår regnskapet og avklarer hva bedriften trenger å levere.",
       "tasks": [
         [
           "Avklare hva som gjenstår",
@@ -80,7 +80,8 @@
       "example": "Datoen for betaling forteller ikke hele historien. Vi ser hva fakturaen gjelder, hvilken periode kostnaden hører til, og om den allerede er fanget opp ved avslutningen.",
       "prepare": [
         "Finn siste saldobalanse og en oversikt over endringer i året.",
-        "Noter hva som gjenstår, for eksempel en varetelling, låneoversikt eller fakturaer som må avklares."
+        "Noter hva som gjenstår, for eksempel en varetelling, låneoversikt eller fakturaer som må avklares.",
+        "Finn fakturaer, bankutskrifter og eventuelle låneoppgaver som mangler ved årsskiftet."
       ],
       "faq": [
         [
@@ -90,8 +91,17 @@
         [
           "Hva skjer hvis regnskapet ikke er ferdig ført?",
           "Vi går gjennom hva som mangler og avklarer eventuelt oppryddingsarbeid før vi avtaler omfanget."
+        ],
+        [
+          "Hva skiller årsoppgjøret for AS og ENK?",
+          "For et AS avklarer vi både selskapets skattemelding og årsregnskapet. For et enkeltpersonforetak går vi gjennom næringsopplysningene til eierens skattemelding og avklarer om foretaket har egne krav til årsregnskap."
+        ],
+        [
+          "Er årsregnskap og skattemelding det samme?",
+          "Det er ulike rapporteringer. Skattemeldingen sendes til Skatteetaten. Årsregnskapet sendes til Regnskapsregisteret når virksomheten har innsendingsplikt. Vi avklarer hvilke leveranser og frister som gjelder for deg."
         ]
-      ]
+      ],
+      "taxGuide": "Skatteetatens veiledning om skattemelding for næringsdrivende"
     },
     "radgivning": {
       "lead": "Bruk regnskapet til å planlegge neste steg, enten du starter bedrift, skal investere eller trenger bedre oversikt over kontantstrømmen.",

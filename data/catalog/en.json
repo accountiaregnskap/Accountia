@@ -61,7 +61,7 @@
       ]
     },
     "arsoppgjor": {
-      "lead": "Get help closing the books, resolving outstanding items and working out what needs to be filed for your business.",
+      "lead": "Get help closing the books and preparing tax returns for your Norwegian AS or ENK. We review the accounts and clarify what your business needs to file.",
       "tasks": [
         [
           "Review what’s left",
@@ -80,7 +80,8 @@
       "example": "We check what the invoice covers, which period the expense relates to and whether it has already been included in the close.",
       "prepare": [
         "Find the latest trial balance and list major changes during the year.",
-        "Make a note of any inventory counts, loan statements or invoices still to be checked."
+        "Make a note of any inventory counts, loan statements or invoices still to be checked.",
+        "Find any missing invoices, bank statements and loan statements as of year-end."
       ],
       "faq": [
         [
@@ -90,8 +91,17 @@
         [
           "What if our bookkeeping is unfinished?",
           "We check what is missing and agree on any additional work before settling the scope."
+        ],
+        [
+          "How does year-end differ for an AS and an ENK?",
+          "For a limited company (AS), we clarify how to prepare the company’s tax return and annual accounts. For a sole proprietorship (ENK), we review the business information for the owner’s tax return and check whether separate annual accounts are required."
+        ],
+        [
+          "Are annual accounts and tax returns the same filing?",
+          "The tax return is filed with the Norwegian Tax Administration. Businesses with a duty to file annual accounts send those accounts to the Register of Company Accounts. We clarify the relevant filings and deadlines for your business."
         ]
-      ]
+      ],
+      "taxGuide": "Norwegian Tax Administration guidance on business tax returns"
     },
     "radgivning": {
       "lead": "Use your accounts to make the next decision, whether you’re starting a business, considering an investment or looking at cash flow.",
