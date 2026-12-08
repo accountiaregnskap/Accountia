@@ -22,6 +22,8 @@ Podemos gestionar la contabilidad del día a día, preparar nóminas o planifica
 
 Nuestra oficina está en AMFI Knarvik, en Alver. Consulta [nuestros datos de contacto y cómo llegar](/es/contact/). También [trabajamos a distancia con empresas de toda Noruega](/es/digital-regnskapsforer/).
 
+{{< office_directions >}}
+
 {{< cta_banner
   title="Concerta una reunión con Accountia Regnskap"
   lead="Cuéntanos qué necesitas y si prefieres reunirte en Knarvik o a distancia."

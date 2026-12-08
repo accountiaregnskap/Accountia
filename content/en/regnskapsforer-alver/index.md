@@ -22,6 +22,8 @@ We can handle bookkeeping, help with payroll or plan the year-end close. If you 
 
 Our office is at AMFI Knarvik in Alver. See our [contact details and directions](/en/contact/). We also [work remotely with businesses across Norway](/en/digital-regnskapsforer/).
 
+{{< office_directions >}}
+
 {{< cta_banner
   title="Arrange a meeting with Accountia Regnskap"
   lead="Tell us what you need and whether you’d prefer to meet in Knarvik or online."

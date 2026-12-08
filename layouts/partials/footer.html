@@ -5,7 +5,7 @@
   </div>
   <div class="container footer-inner">
     <div>
-      <a href="https://maps.google.com/?q={{ site.Params.address }}">{{ site.Params.address }}</a><br>
+      <a href="{{ partial "google-directions-url.html" . }}">{{ site.Params.address }}</a><br>
       {{ i18n "footer_orgnr" }} {{ site.Params.orgnr }}
     </div>
     <div>

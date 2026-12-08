@@ -79,6 +79,9 @@ other = "Email"
 [contact_address]
 other = "Address"
 
+[contact_directions]
+other = "Get directions in Google Maps"
+
 [contact_openhours]
 other = "Opening hours"
 

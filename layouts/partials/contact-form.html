@@ -18,7 +18,9 @@
 
         <div class="contact-row">
           <span class="contact-label">{{ i18n "contact_address" }}</span>
-          <span class="contact-value"><a href="https://maps.google.com/?q={{ site.Params.address }}">{{ site.Params.address }}</a></span>
+          <span class="contact-value">{{ site.Params.address }}<br>
+            <a href="{{ partial "google-directions-url.html" . }}">{{ i18n "contact_directions" }}</a>
+          </span>
         </div>
 
         <div class="contact-row">
