@@ -3,6 +3,6 @@ title: "الإقفال السنوي والإقرار الضريبي"
 translationKey: topic-arsoppgjor
 accountia_topic: arsoppgjor
 url: /ar/services/year-end/
-description: "احصل على مساعدة في إقفال الدفاتر وتسوية البنود المفتوحة وتحديد ما تحتاج شركتك إلى تقديمه."
+description: "نساعدك على إقفال الدفاتر وإعداد الإقرار الضريبي لشركتك ذات المسؤولية المحدودة (AS) أو لمشروعك الفردي (ENK) في النرويج."
 image: /images/accountia-plan.jpg
 ---

@@ -55,6 +55,7 @@
         <details><summary>{{ index . 0 }}</summary><p>{{ index . 1 }}</p></details>
         {{ end }}
         {{ with $info.source }}<p><a href="{{ . }}">{{ index $ui.sources $id }}</a></p>{{ end }}
+        {{ with $info.taxSource }}<p><a href="{{ . }}">{{ $topic.taxGuide }}</a></p>{{ end }}
       </section>
       <section class="topic-related" aria-labelledby="topic-related-title">
         <h2 id="topic-related-title">{{ $ui.related }}</h2>

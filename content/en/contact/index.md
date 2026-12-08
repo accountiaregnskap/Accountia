@@ -8,6 +8,8 @@ bg: "/images/hero.jpg"
 
 You’ll find Accountia at [AMFI Knarvik](https://amfi.no/amfi-knarvik/butikker/accountia-regnskap/) in Alver, at Kvernhusmyrane 1, 5914 Isdalstø. We work remotely with [businesses in Bergen and Western Norway](/en/bergen-vestland/) and across the rest of the country. See our [accounting and payroll services](/en/services/), [pricing](/en/prices/) or [how to switch accountants](/en/switch-accountants/).
 
+[Find our office in Alver](/en/regnskapsforer-alver/) or see [how we work with businesses online across Norway](/en/digital-regnskapsforer/).
+
 {{< service_bento
   variant="soft"
   tag="Contact"

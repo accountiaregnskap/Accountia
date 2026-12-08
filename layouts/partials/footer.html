@@ -35,8 +35,10 @@
         {{ end }}
         <li><a href="{{ $pages.industry_url }}">{{ (index site.Data.industry_directory .Lang).title }}</a></li>
         <li><a href="{{ $pages.switch_url }}">{{ i18n "switch_accountant" }}</a></li>
-        {{ with site.GetPage "/bergen-vestland" }}
-          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ range (slice "/regnskapsforer-alver" "/bergen-vestland" "/digital-regnskapsforer" "/tema-arsoppgjor") }}
+          {{ with site.GetPage . }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{ end }}
         {{ end }}
       </ul>
     </div>

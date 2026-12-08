@@ -61,7 +61,7 @@
       ]
     },
     "arsoppgjor": {
-      "lead": "Recibe ayuda para cerrar los libros, resolver las partidas pendientes y aclarar qué tiene que presentar tu empresa.",
+      "lead": "Te ayudamos a cerrar los libros y preparar las declaraciones de impuestos de tu sociedad (AS) o empresa individual (ENK) en Noruega.",
       "tasks": [
         [
           "Identificar lo que queda pendiente",
@@ -80,7 +80,8 @@
       "example": "Comprobamos a qué se refiere la factura, a qué periodo corresponde el gasto y si ya se tuvo en cuenta al hacer el cierre.",
       "prepare": [
         "Localiza el balance de comprobación más reciente y anota los principales cambios del año.",
-        "Haz una lista de los documentos pendientes, como inventarios, extractos de préstamos o facturas por revisar."
+        "Haz una lista de los documentos pendientes, como inventarios, extractos de préstamos o facturas por revisar.",
+        "Reúne las facturas, los extractos bancarios y los justificantes de préstamos que falten al cierre."
       ],
       "faq": [
         [
@@ -90,8 +91,17 @@
         [
           "¿Qué pasa si la contabilidad está incompleta?",
           "Revisamos lo que falta y acordamos el trabajo adicional antes de definir el alcance."
+        ],
+        [
+          "¿Qué cambia en el cierre de un AS y de un ENK?",
+          "En una sociedad (AS), aclaramos cómo preparar la declaración de la empresa y sus cuentas anuales. En un ENK, revisamos los datos de la actividad para la declaración fiscal de su titular y comprobamos si debe presentar cuentas anuales por separado."
+        ],
+        [
+          "¿Las cuentas anuales y la declaración fiscal se presentan juntas?",
+          "La declaración fiscal se presenta ante la Administración Tributaria noruega. Las empresas obligadas a presentar cuentas anuales las envían al Registro de Cuentas. Te ayudamos a identificar qué debes presentar y cuándo."
         ]
-      ]
+      ],
+      "taxGuide": "Guía de la Administración Tributaria noruega sobre la declaración fiscal de empresas"
     },
     "radgivning": {
       "lead": "Usa las cifras para decidir el próximo paso, al iniciar un negocio, planear una inversión o revisar la tesorería.",

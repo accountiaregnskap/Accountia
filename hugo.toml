@@ -1,6 +1,6 @@
 baseURL = "https://acountia.no/"
 languageCode = "nb-no"
-title = "Accountia"
+title = "Accountia Regnskap"
 
 # Language setup
 defaultContentLanguage = "no"
@@ -9,7 +9,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
 googleReviews = "https://share.google/DmBF0pQuhFFlW6j54"
-siteName = "Accountia"
+siteName = "Accountia Regnskap"
 description = "Regnskapstjenester og økonomisk rådgivning for bedrifter. Effektivt, trygt og tilgjengelig."
 ogImage = "/images/accountia-share.jpg"
 phone = "+47 48342461"
@@ -66,7 +66,7 @@ openhours = "Åpent 08:00–16:00 (man–fre)"
     languageName = "Norsk"
     weight = 1
     [languages.no.params]
-      siteName = "Accountia"
+      siteName = "Accountia Regnskap"
       description = "Regnskapstjenester og økonomisk rådgivning for bedrifter. Effektivt, trygt og tilgjengelig."
       ogImage = "/images/accountia-share.jpg"
       orgnr = "936 229 239"
@@ -106,7 +106,7 @@ openhours = "Åpent 08:00–16:00 (man–fre)"
     languageName = "English"
     weight = 2
     [languages.en.params]
-      siteName = "Accountia"
+      siteName = "Accountia Regnskap"
       description = "Accounting services and financial advisory for businesses. Efficient, reliable, and accessible."
       ogImage = "/images/accountia-share.jpg"
       orgnr = "936 229 239"
@@ -148,7 +148,7 @@ languageName = "Español"
 weight = 3
 
 [languages.es.params]
-  siteName = "Accountia"
+  siteName = "Accountia Regnskap"
   description = "Servicios contables y asesoría financiera para empresas. Eficiente, fiable y accesible."
   ogImage = "/images/accountia-share.jpg"
   orgnr = "936 229 239"
@@ -189,7 +189,7 @@ languageName = "العربية"
 weight = 4
 
 [languages.ar.params]
-  siteName = "Accountia"
+  siteName = "Accountia Regnskap"
   description = "خدمات محاسبية واستشارات مالية للشركات. فعّالة وموثوقة وسهلة الوصول."
   ogImage = "/images/accountia-share.jpg"
   orgnr = "936 229 239"

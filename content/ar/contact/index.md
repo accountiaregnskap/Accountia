@@ -7,6 +7,8 @@ bg: "/images/hero.jpg"
 
 يقع مكتب Accountia في [مركز AMFI Knarvik](https://amfi.no/amfi-knarvik/butikker/accountia-regnskap/) في بلدية ألفر، وعنوانه Kvernhusmyrane 1, 5914 Isdalstø. نتابع أيضاً أعمال [الشركات في بيرغن وغرب النرويج](/ar/bergen-vestland/) عن بُعد، ونخدم الشركات في بقية أنحاء البلاد. يمكنك إرسال استفسارك بالعربية. يمكنك الاطلاع على [خدمات المحاسبة والرواتب](/ar/services/) و[الأسعار](/ar/prices/) و[خطوات تغيير المحاسب](/ar/switch-accountants/).
 
+يمكنك [معرفة موقع مكتبنا في ألفر](/ar/regnskapsforer-alver/) أو الاطّلاع على [خدمات المحاسبة عن بُعد في جميع أنحاء النرويج](/ar/digital-regnskapsforer/).
+
 {{< service_bento
   variant="soft"
   tag="التواصل"

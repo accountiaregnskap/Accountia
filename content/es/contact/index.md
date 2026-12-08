@@ -7,6 +7,8 @@ bg: "/images/hero.jpg"
 
 Nuestra oficina está en [AMFI Knarvik](https://amfi.no/amfi-knarvik/butikker/accountia-regnskap/), en Alver, Kvernhusmyrane 1, 5914 Isdalstø. También atendemos a distancia a [empresas de Bergen y del oeste de Noruega](/es/bergen-vestland/), así como del resto del país. Consulta nuestros [servicios de contabilidad y nóminas](/es/services/), [precios](/es/prices/) o [cómo cambiar de asesoría contable](/es/cambiar-asesoria/).
 
+[Encuentra nuestra oficina en Alver](/es/regnskapsforer-alver/) o descubre [cómo trabajamos a distancia con empresas de toda Noruega](/es/digital-regnskapsforer/).
+
 {{< service_bento
   variant="soft"
   tag="Contacto"
