@@ -1,0 +1,27 @@
+{{- $url := .Permalink -}}
+{{- $businessID := printf "%s#accountia" $url -}}
+{{- $address := dict "@type" "PostalAddress"
+  "streetAddress" "Kvernhusmyrane 1"
+  "postalCode" "5914"
+  "addressLocality" "Isdalstø"
+  "addressCountry" "NO"
+-}}
+{{- $business := dict "@type" "AccountingService"
+  "@id" $businessID
+  "name" "Accountia Regnskap"
+  "url" $url
+  "logo" (absURL "/images/accountia_logo_horizontal.png")
+  "telephone" site.Params.phone
+  "email" site.Params.email
+  "address" $address
+  "identifier" (dict "@type" "PropertyValue" "propertyID" "NO:ORGNR" "value" (replace site.Params.orgnr " " ""))
+  "sameAs" (slice "https://g.page/r/CWbPcvqbX7RDEBM" "https://www.instagram.com/accountia_regnskap/")
+-}}
+{{- $website := dict "@type" "WebSite"
+  "@id" (printf "%s#website" $url)
+  "name" "Accountia Regnskap"
+  "alternateName" "Accountia"
+  "url" $url
+  "publisher" (dict "@id" $businessID)
+-}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $website $business) | jsonify | safeJS }}</script>
