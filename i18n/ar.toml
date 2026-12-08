@@ -76,6 +76,9 @@ other = "البريد"
 [contact_address]
 other = "العنوان"
 
+[contact_directions]
+other = "الاتجاهات على خرائط Google"
+
 [contact_openhours]
 other = "ساعات العمل"
 

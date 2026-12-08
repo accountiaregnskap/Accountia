@@ -1,0 +1,2 @@
+{{- $destination := printf "%s, %s" site.Params.siteName site.Params.address | urlquery -}}
+{{- return (printf "https://www.google.com/maps/dir/?api=1&destination=%s&destination_place_id=%s" $destination (urlquery site.Params.googlePlaceID)) -}}

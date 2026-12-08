@@ -22,6 +22,8 @@ Vi kan ta hånd om den løpende bokføringen, hjelpe med lønn eller planlegge �
 
 Kontoret ligger på AMFI Knarvik i Alver. Se [kontaktinformasjon og veibeskrivelse](/kontakt/). Om du holder til et annet sted, kan vi også samarbeide [digitalt i hele Norge](/digital-regnskapsforer/).
 
+{{< office_directions >}}
+
 {{< cta_banner
   title="Avtal et møte med Accountia Regnskap"
   lead="Si hva du trenger hjelp med og om du vil møtes i Knarvik eller digitalt."

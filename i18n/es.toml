@@ -85,6 +85,9 @@ other = "Correo electrónico"
 [contact_address]
 other = "Dirección"
 
+[contact_directions]
+other = "Cómo llegar en Google Maps"
+
 [contact_openhours]
 other = "Horario de atención"
 

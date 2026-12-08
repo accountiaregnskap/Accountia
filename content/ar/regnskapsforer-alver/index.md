@@ -22,6 +22,8 @@ lead: "تجد مكتب Accountia Regnskap في مركز AMFI Knarvik، وعنو�
 
 يقع مكتبنا في مركز AMFI Knarvik ببلدية ألفر. اطّلع على [معلومات التواصل والاتجاهات](/ar/contact/). يمكننا أيضاً [التعاون مع شركتك عن بُعد في أي مكان في النرويج](/ar/digital-regnskapsforer/).
 
+{{< office_directions >}}
+
 {{< cta_banner
   title="احجز اجتماعاً مع Accountia Regnskap"
   lead="أخبرنا بما تحتاج إليه وإذا كنت تفضّل الاجتماع في كنارفيك أو عن بُعد."

@@ -9,6 +9,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
 googleReviews = "https://share.google/DmBF0pQuhFFlW6j54"
+googlePlaceID = "ChIJz2k7OM8DPUYRZs9y-ptftEM"
 siteName = "Accountia Regnskap"
 description = "Regnskapstjenester og økonomisk rådgivning for bedrifter. Effektivt, trygt og tilgjengelig."
 ogImage = "/images/accountia-share.jpg"

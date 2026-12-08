@@ -79,6 +79,9 @@ other = "E-post"
 [contact_address]
 other = "Adresse"
 
+[contact_directions]
+other = "Veibeskrivelse i Google Maps"
+
 [contact_openhours]
 other = "Åpningstid"
 
