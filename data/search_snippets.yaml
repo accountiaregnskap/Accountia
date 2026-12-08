@@ -1,0 +1,175 @@
+no:
+  home:
+    title: "Regnskapsfører i Knarvik og Alver | Accountia Regnskap"
+    description: "Accountia hjelper små og mellomstore bedrifter med bokføring, lønn, MVA og årsoppgjør. Kontor på AMFI Knarvik og digital oppfølging i hele Norge."
+  site-services:
+    title: "Regnskapstjenester for bedrifter | Accountia"
+    description: "Få hjelp med bokføring, lønn, MVA, årsoppgjør og økonomisk rådgivning. Velg de regnskapstjenestene bedriften trenger."
+  site-prices:
+    title: "Hva koster en regnskapsfører? | Accountia"
+    description: "Se hva som påvirker prisen på regnskap for enkeltpersonforetak og AS. Beskriv behovet og be Accountia om et uforpliktende tilbud."
+  site-contact:
+    title: "Kontakt regnskapsfører i Knarvik | Accountia"
+    description: "Besøk Accountia Regnskap på AMFI Knarvik i Alver, Kvernhusmyrane 1, 5914 Isdalstø. Kontakt oss om regnskap, lønn eller et pristilbud."
+  site-switch:
+    title: "Bytte regnskapsfører? Slik gjør du det | Accountia"
+    description: "Se hvordan Accountia hjelper deg å bytte regnskapsfører, fra overføring av regnskapsdata og bilag til oppstart og videre oppfølging."
+  site-industry:
+    title: "Regnskap for bygg, transport og flere bransjer | Accountia"
+    description: "Se hvordan vi tilpasser regnskap og lønn til håndverk og bygg, transport, netthandel, restauranter, eiendom og konsulenter."
+  service-bookkeeping:
+    title: "Bokføring og regnskap for bedrifter | Accountia"
+    description: "Få hjelp med bilag, avstemming og rapportering. Accountia tilpasser den løpende bokføringen til arbeidsflyten i din bedrift."
+  service-payroll:
+    title: "Lønnskjøring og lønnstjenester | Accountia"
+    description: "Få hjelp med lønnskjøring, lønnsslipper, avstemming og A-melding. Vi tilpasser arbeidsflyten for lønn til bedriften din."
+  topic-mva:
+    title: "Hjelp med MVA og mva-melding | Accountia"
+  topic-arsoppgjor:
+    title: "Årsoppgjør for bedrifter | Accountia"
+  topic-radgivning:
+    title: "Økonomisk rådgivning for bedrifter | Accountia"
+  topic-handverk:
+    title: "Regnskap for håndverkere og byggfirma | Accountia"
+  topic-transport:
+    title: "Regnskap for transportbedrifter | Accountia"
+  topic-netthandel:
+    title: "Regnskap for nettbutikker | Accountia"
+  topic-servering:
+    title: "Regnskap for restauranter og servering | Accountia"
+  topic-eiendom:
+    title: "Regnskap for eiendom og utleie | Accountia"
+  topic-konsulent:
+    title: "Regnskap for konsulenter | Accountia"
+
+en:
+  home:
+    title: "Accountant in Knarvik and Alver | Accountia Regnskap"
+    description: "Bookkeeping, payroll, VAT and year-end accounting for small and medium-sized businesses. Visit us in Knarvik or work with us remotely across Norway."
+  site-services:
+    title: "Accounting Services for Businesses in Norway | Accountia"
+    description: "Get help with bookkeeping, payroll, VAT, year-end accounts and financial advice. Choose the accounting services your business needs."
+  site-prices:
+    title: "How Much Does an Accountant Cost? | Accountia"
+    description: "Find out what affects your accounting costs and request a tailored, no-obligation quote for your business in Norway."
+  site-contact:
+    title: "Contact an Accountant in Knarvik | Accountia"
+    description: "Find Accountia Regnskap at AMFI Knarvik in Alver, Kvernhusmyrane 1, 5914 Isdalstø. Ask us about accounting, payroll or a quote."
+  site-switch:
+    title: "How to Switch Accountants in Norway | Accountia"
+    description: "See how Accountia helps you switch accountants, transfer your records and set up a clear workflow for your business."
+  site-industry:
+    title: "Industry Accounting Services in Norway | Accountia"
+    description: "Accounting and payroll for construction, transport, e-commerce, restaurants, real estate and consulting businesses."
+  service-bookkeeping:
+    title: "Bookkeeping for Businesses in Norway | Accountia"
+    description: "Get help with receipts, reconciliations and financial reporting. We adapt ongoing bookkeeping to how your business works."
+  service-payroll:
+    title: "Payroll Services for Businesses in Norway | Accountia"
+    description: "Get help with payroll, payslips, reconciliations and A-melding reporting for your Norwegian business."
+  topic-mva:
+    title: "VAT Accounting and Returns in Norway | Accountia"
+  topic-arsoppgjor:
+    title: "Year-End Accounting in Norway | Accountia"
+  topic-radgivning:
+    title: "Financial Advice for Businesses in Norway | Accountia"
+  topic-handverk:
+    title: "Accounting for Trades and Construction | Accountia"
+  topic-transport:
+    title: "Accounting for Transport Companies | Accountia"
+  topic-netthandel:
+    title: "Accounting for Online Shops | Accountia"
+  topic-servering:
+    title: "Accounting for Restaurants and Catering | Accountia"
+  topic-eiendom:
+    title: "Accounting for Property and Rentals | Accountia"
+  topic-konsulent:
+    title: "Accounting for Consultants | Accountia"
+
+es:
+  home:
+    title: "Asesoría contable en Knarvik y Alver | Accountia Regnskap"
+    description: "Contabilidad, nóminas, IVA y cierre anual para pymes. Oficina en Knarvik y atención a distancia para empresas de toda Noruega."
+  site-services:
+    title: "Servicios contables para empresas en Noruega | Accountia"
+    description: "Contabilidad, nóminas, IVA, cierre anual y asesoría financiera. Elige los servicios que necesitas para tu empresa."
+  site-prices:
+    title: "¿Cuánto cuesta la contabilidad en Noruega? | Accountia"
+    description: "Descubre qué influye en el precio de la contabilidad y solicita un presupuesto sin compromiso para tu empresa en Noruega."
+  site-contact:
+    title: "Contacta con nuestra asesoría en Knarvik | Accountia"
+    description: "Visita Accountia Regnskap en AMFI Knarvik, Alver, Kvernhusmyrane 1, 5914 Isdalstø. Pregúntanos por contabilidad, nóminas o un presupuesto."
+  site-switch:
+    title: "Cómo cambiar de asesoría contable en Noruega | Accountia"
+    description: "Descubre cómo te ayudamos a cambiar de asesoría, transferir tu documentación contable y organizar el traspaso."
+  site-industry:
+    title: "Contabilidad por sectores en Noruega | Accountia"
+    description: "Servicios contables para construcción, transporte, comercio electrónico, hostelería, inmobiliarias y consultoras."
+  service-bookkeeping:
+    title: "Contabilidad para empresas en Noruega | Accountia"
+    description: "Te ayudamos con el registro de facturas, las conciliaciones y los informes financieros de tu empresa."
+  service-payroll:
+    title: "Gestión de nóminas en Noruega | Accountia"
+    description: "Te ayudamos a preparar las nóminas, emitir los recibos de sueldo y presentar los informes A-melding de tu empresa."
+  topic-mva:
+    title: "Contabilidad y declaraciones de IVA en Noruega | Accountia"
+  topic-arsoppgjor:
+    title: "Cierre contable anual en Noruega | Accountia"
+  topic-radgivning:
+    title: "Asesoría financiera para empresas en Noruega | Accountia"
+  topic-handverk:
+    title: "Contabilidad para el sector de la construcción | Accountia"
+  topic-transport:
+    title: "Contabilidad para empresas de transporte | Accountia"
+  topic-netthandel:
+    title: "Contabilidad para tiendas en línea | Accountia"
+  topic-servering:
+    title: "Contabilidad para restaurantes y catering | Accountia"
+  topic-eiendom:
+    title: "Contabilidad para inmobiliarias y alquileres | Accountia"
+  topic-konsulent:
+    title: "Contabilidad para profesionales y consultoras | Accountia"
+
+ar:
+  home:
+    title: "مكتب محاسبة في كنارفيك وألفر | Accountia Regnskap"
+    description: "خدمات مسك الدفاتر والرواتب وضريبة القيمة المضافة والإقفال السنوي للشركات الصغيرة والمتوسطة. مكتبنا في كنارفيك ونخدم الشركات في جميع أنحاء النرويج عن بُعد."
+  site-services:
+    title: "خدمات محاسبية للشركات في النرويج | Accountia"
+    description: "اختر ما تحتاجه شركتك من خدمات مسك الدفاتر والرواتب وضريبة القيمة المضافة والإقفال السنوي والاستشارات المالية."
+  site-prices:
+    title: "كم تبلغ تكلفة المحاسب في النرويج؟ | Accountia"
+    description: "تعرّف على العوامل التي تحدد تكلفة المحاسبة واطلب عرض سعر يناسب احتياجات شركتك في النرويج دون التزام."
+  site-contact:
+    title: "تواصل مع مكتب المحاسبة في كنارفيك | Accountia"
+    description: "تجدنا في مركز AMFI Knarvik في بلدية ألفر، وعنواننا Kvernhusmyrane 1, 5914 Isdalstø. تواصل معنا للاستفسار عن المحاسبة أو الرواتب أو الأسعار."
+  site-switch:
+    title: "كيف تغيّر محاسب شركتك في النرويج؟ | Accountia"
+    description: "نساعدك على نقل السجلات والمستندات المحاسبية وتنظيم الانتقال من محاسبك الحالي إلى فريقنا."
+  site-industry:
+    title: "المحاسبة حسب قطاع شركتك في النرويج | Accountia"
+    description: "خدمات المحاسبة والرواتب لشركات البناء والنقل والتجارة الإلكترونية والمطاعم والعقارات والاستشارات."
+  service-bookkeeping:
+    title: "مسك الدفاتر ومحاسبة الشركات في النرويج | Accountia"
+    description: "نساعد شركتك في تسجيل الفواتير وتسوية الحسابات وإعداد التقارير المالية، بما يتناسب مع طريقة عملك."
+  service-payroll:
+    title: "خدمات الرواتب للشركات في النرويج | Accountia"
+    description: "نساعد شركتك على إعداد الرواتب وكشوفها وتسوية الحسابات وتقديم تقارير A-melding."
+  topic-mva:
+    title: "محاسبة وإقرارات ضريبة القيمة المضافة في النرويج | Accountia"
+  topic-arsoppgjor:
+    title: "الإقفال المحاسبي السنوي للشركات في النرويج | Accountia"
+  topic-radgivning:
+    title: "استشارات مالية للشركات في النرويج | Accountia"
+  topic-handverk:
+    title: "المحاسبة لشركات البناء وأصحاب الحرف | Accountia"
+  topic-transport:
+    title: "المحاسبة لشركات النقل | Accountia"
+  topic-netthandel:
+    title: "المحاسبة للمتاجر الإلكترونية | Accountia"
+  topic-servering:
+    title: "المحاسبة للمطاعم وشركات تقديم الطعام | Accountia"
+  topic-eiendom:
+    title: "المحاسبة لشركات العقارات والتأجير | Accountia"
+  topic-konsulent:
+    title: "المحاسبة للمستشارين وشركات الاستشارات | Accountia"

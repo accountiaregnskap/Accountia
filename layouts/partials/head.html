@@ -5,11 +5,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta name="theme-color" content="#f9f7f2" />
-<title>{{ if .IsHome }}{{ i18n "site_seo_title" }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+{{- $searchKey := cond .IsHome "home" (.Params.translationKey | default "") -}}
+{{- $snippets := index site.Data.search_snippets .Lang -}}
+{{- $snippet := index $snippets $searchKey | default dict -}}
+{{- $pageTitle := or $snippet.title (printf "%s · %s" .Title site.Title) -}}
+{{- $pageDescription := or $snippet.description .Description .Params.lead site.Params.description -}}
+<title>{{ $pageTitle }}</title>
 
 {{/* Open Graph + Twitter */}}
-{{- $ogTitle := (cond .IsHome (i18n "site_seo_title") (printf "%s · %s" .Title site.Title)) -}}
-{{- $ogDesc := or .Params.description .Description (or (.Summary | plainify | htmlUnescape | truncate 160) site.Params.description) -}}
 {{- $ogImage := site.Params.ogImage -}}
 {{- with .Params.og_image }}{{ $ogImage = . }}{{ end -}}
 {{- with .Params.image }}{{ $ogImage = . }}{{ end -}}
@@ -20,19 +23,26 @@
 {{ range .AllTranslations }}
 <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
 {{ end }}
-<meta name="description" content="{{ $ogDesc }}" />
+{{ range where .AllTranslations "Lang" "no" }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+{{ end }}
+<meta name="description" content="{{ $pageDescription }}" />
 
-<meta property="og:title" content="{{ $ogTitle }}" />
-<meta property="og:description" content="{{ $ogDesc }}" />
+<meta property="og:title" content="{{ $pageTitle }}" />
+<meta property="og:description" content="{{ $pageDescription }}" />
 <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
 <meta property="og:image" content="{{ $ogImageAbs }}" />
 <meta property="og:site_name" content="{{ site.Params.siteName | default site.Title }}" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="{{ $ogTitle }}" />
-<meta name="twitter:description" content="{{ $ogDesc }}" />
+<meta name="twitter:title" content="{{ $pageTitle }}" />
+<meta name="twitter:description" content="{{ $pageDescription }}" />
 <meta name="twitter:image" content="{{ $ogImageAbs }}" />
+
+{{ if and .IsHome (eq .Lang "no") }}
+  {{ partial "business-schema.html" . }}
+{{ end }}
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18039228520"></script>

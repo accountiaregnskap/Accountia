@@ -5,6 +5,7 @@ title = "Accountia"
 # Language setup
 defaultContentLanguage = "no"
 defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term"]
 
 [params]
 googleReviews = "https://share.google/DmBF0pQuhFFlW6j54"
@@ -141,7 +142,6 @@ openhours = "Åpent 08:00–16:00 (man–fre)"
         url = "/en/contact/"
         weight = 6
 
-disableKinds = ["taxonomy", "term"]
 
 [languages.es]
 languageName = "Español"
