@@ -18,7 +18,7 @@ phone = "+47 48342461"
 email = "info@acountia.no"
 address = "Kvernhusmyrane 1, 5914 Isdalstø"
 orgnr = "936 229 239"
-openhours = "Åpent 08:00–16:00 (man–fre)"
+openhours = "Åpent 09:00–17:00 (man–fre)"
 
 [[module.mounts]]
   source = "content"
@@ -75,7 +75,7 @@ openhours = "Åpent 08:00–16:00 (man–fre)"
       phone = "483 42 461"
       whatsapp = "https://wa.me/4748342461"
       email = "info@acountia.no"
-      openhours = "Åpent 08:00–16:00 (man–fre)"
+      openhours = "Åpent 09:00–17:00 (man–fre)"
 
     [languages.no.menu]
       [[languages.no.menu.main]]
@@ -115,7 +115,7 @@ openhours = "Åpent 08:00–16:00 (man–fre)"
       phone = "+47 48342461"
       whatsapp = "https://wa.me/4748342461"
       email = "info@acountia.no"
-      openhours = "Open 08:00–16:00 (Mon–Fri)"
+      openhours = "Open 09:00–17:00 (Mon–Fri)"
 
     [languages.en.menu]
       [[languages.en.menu.main]]
@@ -157,7 +157,7 @@ weight = 3
   phone = "+47 48342461"
       whatsapp = "https://wa.me/4748342461"
   email = "info@acountia.no"
-  openhours = "Abierto 08:00–16:00 (Lun–Vie)"
+  openhours = "Abierto 09:00–17:00 (Lun–Vie)"
 [languages.es.menu]
 [[languages.es.menu.main]]
 name = "Inicio"
@@ -198,7 +198,7 @@ weight = 4
   phone = "+47 48342461"
       whatsapp = "https://wa.me/4748342461"
   email = "info@acountia.no"
-  openhours = "ساعات العمل 08:00–16:00 (الاثنين–الجمعة)"
+  openhours = "ساعات العمل 09:00–17:00 (الاثنين–الجمعة)"
 
 [languages.ar.menu]
 [[languages.ar.menu.main]]

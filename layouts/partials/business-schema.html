@@ -14,6 +14,10 @@
   "telephone" site.Params.phone
   "email" site.Params.email
   "address" $address
+  "openingHoursSpecification" (slice (dict "@type" "OpeningHoursSpecification"
+    "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday" "Friday")
+    "opens" "09:00"
+    "closes" "17:00"))
   "identifier" (dict "@type" "PropertyValue" "propertyID" "NO:ORGNR" "value" (replace site.Params.orgnr " " ""))
   "sameAs" (slice "https://g.page/r/CWbPcvqbX7RDEBM" "https://www.instagram.com/accountia_regnskap/")
 -}}
