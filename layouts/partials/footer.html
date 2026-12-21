@@ -28,10 +28,6 @@
     <div>
       <strong>{{ i18n "footer_navigation" }}</strong>
       <ul class="footer-pages">
-        {{ if eq .Lang "no" }}
-          <li><a href="/regnskapssjekk/">Gratis regnskapssjekk</a></li>
-          <li><a href="/regnskapssjekk/#pamelding">Regnskapstips og tilbud</a></li>
-        {{ end }}
         {{ range site.Menus.main }}
           {{ if and (ne .URL site.Home.RelPermalink) (ne .URL $pages.contact) }}
             <li><a href="{{ .URL }}">{{ .Name }}</a></li>

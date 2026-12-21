@@ -20,12 +20,6 @@ t6="🧑‍⚖️ Dine rettigheter"
 d6="Du kan be om innsyn, retting eller sletting av personopplysninger når som helst."
 >}}
 
-## Regnskapssjekk og påmelding
-
-Regnskapssjekken beregner beløpene i nettleseren din. Du kan bruke den og be om pris uten å melde deg på e-postlisten.
-
-Når du velger å få regnskapstips og tilbud fra Accountia Regnskap, bruker vi e-postadressen din og opplysninger om påmeldingen til å sende deg det du har samtykket til og dokumentere samtykket. Vi bruker Brevo til å administrere e-postlisten og sende ut e-post. Du kan trekke samtykket tilbake via avmeldingslenken i hver utsendelse eller ved å kontakte [info@acountia.no](mailto:info@acountia.no). Etter avmelding kan vi beholde adressen på en sperreliste for å respektere valget ditt.
-
 {{< service_bento
   variant="soft"
   tag="Personvern"

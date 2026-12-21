@@ -12,7 +12,6 @@
       <div class="front-actions">
         <a class="action-main" href="{{ .Params.hero_cta_primary_url }}">{{ .Params.hero_cta_primary_label }}</a>
         <a class="action-link" href="#featured-services">{{ (index site.Data.featured_services .Lang).browse }}</a>
-        {{ if eq .Lang "no" }}<a class="action-link" href="/regnskapssjekk/">Sammenlign regnskapspriser</a>{{ end }}
       </div>
       <a class="front-review" href="{{ site.Params.googleReviews }}">{{ i18n "google_reviews" }} <span aria-hidden="true">↗</span></a>
     </div>
