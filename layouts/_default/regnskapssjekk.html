@@ -1,0 +1,69 @@
+{{ define "main" }}
+{{ $style := resources.FromString "css/regnskapssjekk.css" (readFile "static/css/regnskapssjekk.css") | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<div class="annual-check">
+  <header>
+    <p class="check-kicker">Gratis regnskapssjekk for AS og ENK</p>
+    <h1>{{ .Title }}</h1>
+    <p>Lavest månedspris gir ikke alltid lavest årspris. Sammenlign to avtaler som dekker de samme oppgavene, og se hva du betaler når tilleggene er med.</p>
+  </header>
+  <noscript>Slå på JavaScript for å regne ut årsbeløpene. Du kan også <a href="/priser/#quote-builder">be oss om et tilbud</a>.</noscript>
+  <section class="check-panel" aria-label="Sammenlign regnskapskostnader" hidden id="check-panel">
+    <div class="check-fields">
+      <h2>Sammenlign to avtaler</h2>
+      <p id="check-guide">Bruk kroner uten mva. Ta bare med tillegg som kommer utenom fastprisen. Tomme felt teller som null.</p>
+      <div class="check-row check-head" aria-hidden="true"><span>Kostnad</span><span>I dag</span><span>Nytt tilbud</span></div>
+      {{ $rows := slice (slice "Fastpris" "per måned" 12) (slice "Programvare" "per måned" 12) (slice "Lønn og bilag" "tillegg per måned" 12) (slice "Årsoppgjør" "per år" 1) (slice "Andre tillegg" "per år" 1) }}
+      {{ range $row := $rows }}
+        <div class="check-row">
+          <span>{{ index $row 0 }}<small>{{ index $row 1 }}</small></span>
+          {{ range $i, $name := slice "i dag" "i nytt tilbud" }}
+            <input type="text" inputmode="decimal" autocomplete="off" placeholder="0" maxlength="14" aria-describedby="check-guide check-status"
+              data-column="{{ $i }}" data-factor="{{ index $row 2 }}" aria-label="{{ index $row 0 }} {{ index $row 1 }} {{ $name }}">
+          {{ end }}
+        </div>
+      {{ end }}
+      <div class="check-tools">
+        <button type="button" id="check-example">Vis regneeksempel</button>
+        <button type="button" id="check-reset">Nullstill</button>
+        <button type="button" id="check-print">Skriv ut</button>
+      </div>
+      <div role="status" id="check-status"></div>
+    </div>
+    <div class="check-result" aria-live="polite" aria-atomic="true">
+      {{ range $i, $name := slice "Dagens årskostnad" "Årskostnad med nytt tilbud" }}
+        <p>{{ $name }}</p>
+        <strong id="check-total-{{ $i }}">–</strong>
+        <div aria-hidden="true" class="check-track"><div id="check-bar-{{ $i }}"></div></div>
+      {{ end }}
+      <p id="check-difference">Fyll inn en kostnad for å se årsbeløpet.</p>
+    </div>
+  </section>
+  <p class="check-note">Du trenger ingen innlogging. Kalkulatoren regner i nettleseren og sender ingen av beløpene til Accountia.</p>
+  <div class="check-actions">
+    <section>
+      <h2>Vil du ha en pris fra oss?</h2>
+      <p>Oppgi omtrent hvor mange bilag og ansatte dere har, og hvilke oppgaver dere vil sette bort. Da kan vi gi dere et uforpliktende tilbud. Du blir ikke meldt på e-postlisten.</p>
+      <a class="check-cta" href="/priser/#quote-builder">Be om et tilbud</a>
+    </section>
+    <section id="pamelding">
+      <h2>Regnskapstips og tilbud</h2>
+      <p>Få praktiske råd og tilbud om regnskapstjenester fra Accountia Regnskap på e-post. Du kan melde deg av når som helst.</p>
+      {{ with .Params.signup_url }}
+        <a class="check-cta" href="{{ . }}" rel="noreferrer">Gå til påmelding</a>
+        <small>Bekreft påmeldingen via lenken du får på e-post. <a href="/personvern/">Personvern</a></small>
+      {{ else }}
+        <a class="check-cta" href="mailto:info@acountia.no?subject=P%C3%A5melding%20til%20regnskapstips%20og%20tilbud&amp;body=Ja%2C%20jeg%20%C3%B8nsker%20regnskapstips%20og%20tilbud%20om%20regnskapstjenester%20fra%20Accountia%20Regnskap%20p%C3%A5%20e-post%20til%20adressen%20jeg%20sender%20fra.%20Jeg%20kan%20n%C3%A5r%20som%20helst%20melde%20meg%20av.">Åpne e-post for påmelding</a>
+        <small>Send påmeldingen selv fra jobbadressen din til info@acountia.no. <a href="/personvern/">Personvern</a></small>
+        <details class="check-webmail">
+          <summary>Bruker du nettpost?</summary>
+          <p>Send en e-post til info@acountia.no med emnet «Påmelding til regnskapstips og tilbud» og denne teksten</p>
+          <p>«Ja, jeg ønsker regnskapstips og tilbud om regnskapstjenester fra Accountia Regnskap på e-post til adressen jeg sender fra. Jeg kan når som helst melde meg av.»</p>
+        </details>
+      {{ end }}
+    </section>
+  </div>
+</div>
+{{ $js := resources.FromString "js/regnskapssjekk.js" (readFile "static/js/regnskapssjekk.js") | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}"></script>
+{{ end }}

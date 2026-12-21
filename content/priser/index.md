@@ -5,6 +5,8 @@ lead: "Prisen avhenger av hvilke oppgaver vi tar hånd om, hvor mye som skal fø
 bg: "/images/hero.jpg"
 ---
 
+Har du to tilbud du vil sammenligne? [Regn ut årskostnaden gratis](/regnskapssjekk/).
+
 {{< quote_builder >}}
 
 {{< services_faq
